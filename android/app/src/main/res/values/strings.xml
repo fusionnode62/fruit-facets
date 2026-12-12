@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fruit Facets</string>
+
+    <string name="brand_title">FRUIT FACETS</string>
+    <string name="brand_subtitle">ROYAL FACET INSPECTION</string>
+    <string name="loader_caption">LOADING THE LAMPS</string>
+
+    <string name="menu_tagline">TWO LAMPS. ONE TRUE ANGLE.</string>
+    <string name="play">PLAY</string>
+    <string name="levels">LEVELS</string>
+    <string name="game_rules">GAME RULES</string>
+    <string name="settings">SETTINGS</string>
+    <string name="menu">MENU</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="next_board">NEXT BOARD</string>
+
+    <string name="roll_left">ROLL LEFT</string>
+    <string name="roll_right">ROLL RIGHT</string>
+    <string name="flip_lamp">FLIP LAMP</string>
+    <string name="drop_seal">DROP SEAL</string>
+    <string name="resume">RESUME</string>
+    <string name="hold_title">HOLD</string>
+    <string name="hold_body">THE LAMPS STAY WARM WHILE THE BENCH RESTS.</string>
+
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_boards_cleared">BOARDS CLEARED</string>
+    <string name="stat_score">SCORE</string>
+    <string name="stat_rolls_used">ROLLS USED</string>
+    <string name="stat_best_streak">BEST STREAK</string>
+
+    <string name="board_chip">BOARD %1$02d - %2$s</string>
+    <string name="board_label">BOARD %1$02d</string>
+    <string name="rolls_format">ROLLS %1$d/%2$d</string>
+    <string name="streak_format">STREAK x%1$s</string>
+    <string name="piece_format">PIECE %1$d/%2$d</string>
+    <string name="seed_format">SEED #%1$d</string>
+    <string name="best_score_format">BEST SCORE %1$s</string>
+    <string name="pieces_format">%1$d PIECES</string>
+    <string name="new_best">NEW BEST</string>
+
+    <string name="lamp_a">LAMP A</string>
+    <string name="lamp_b">LAMP B</string>
+    <string name="lamp_mode_a">WARM RAY ONLY</string>
+    <string name="lamp_mode_b">COLD RAY ONLY</string>
+    <string name="lamp_mode_both">BOTH RAYS</string>
+    <string name="shuttered">SHUTTERED</string>
+    <string name="target_tag">TARGET</string>
+    <string name="live_tag">LIVE</string>
+    <string name="vein_rib">RIB</string>
+    <string name="vein_star">STAR</string>
+    <string name="vein_wave">WAVE</string>
+    <string name="vein_core">CORE</string>
+
+    <string name="control_hint">PICK A DISC. ROTATE IT UNTIL BOTH OUTLINES MATCH. THEN SEAL IT.</string>
+
+    <string name="result_win">BOARD CLEARED</string>
+    <string name="result_lose">FUSES BLOWN</string>
+    <string name="grade_gold">GOLD</string>
+    <string name="grade_silver">SILVER</string>
+    <string name="grade_bronze">BRONZE</string>
+    <string name="grade_none">NO GRADE</string>
+
+    <string name="board_first_light">FIRST LIGHT</string>
+    <string name="board_warm_ray">WARM RAY</string>
+    <string name="board_cold_ray">COLD RAY</string>
+    <string name="board_second_view">SECOND VIEW</string>
+    <string name="board_both_lamps">BOTH LAMPS</string>
+    <string name="board_twin_plates">TWIN PLATES</string>
+    <string name="board_coupled_pair">COUPLED PAIR</string>
+    <string name="board_royal_bench">ROYAL BENCH</string>
+    <string name="board_royal_rotation">ROYAL ROTATION</string>
+
+    <string name="coupling_free">FREE DISCS</string>
+    <string name="coupling_meshed">MESHED DISCS</string>
+    <string name="locked">LOCKED</string>
+    <string name="levels_empty">NO GRADES SEALED YET - PLAY TO EARN ONE</string>
+    <string name="levels_title">BOARD LADDER</string>
+    <string name="rules_title">GAME RULES</string>
+    <string name="settings_title">SETTINGS</string>
+
+    <string name="rules_step_1_title">THE VEIN RING</string>
+    <string name="rules_step_1_body">EVERY HALF CARRIES TWELVE VEIN FACETS, ONE AT EACH THIRTY DEGREE DETENT OF THE TURNTABLE.</string>
+    <string name="rules_step_2_title">THE WARM RAY</string>
+    <string name="rules_step_2_body">LAMP A READS THE FACET STANDING AT THE INDEX MARK AND PRINTS IT ON THE LEFT GLASS.</string>
+    <string name="rules_step_3_title">THE COLD RAY</string>
+    <string name="rules_step_3_body">LAMP B STANDS A QUARTER TURN AROUND THE BENCH, SO IT READS THE RING THREE DETENTS FURTHER ON.</string>
+    <string name="rules_step_4_title">MESHED PLATES</string>
+    <string name="rules_step_4_body">COUPLED DISCS TURN TOGETHER, SO ONE SHARED ANGLE HAS TO SATISFY EVERY PIECE AT ONCE.</string>
+
+    <string name="setting_facet_tags">FACET TAGS</string>
+    <string name="setting_facet_tags_body">NAME EACH OUTLINE UNDER THE GLASS: RIB, STAR, WAVE OR CORE.</string>
+    <string name="setting_left_hand">LEFT-HAND BAR</string>
+    <string name="setting_left_hand_body">MIRROR THE ROLL CONTROLS FOR A LEFT THUMB.</string>
+    <string name="setting_on">ON</string>
+    <string name="setting_off">OFF</string>
+
+    <string name="cd_logo">Royal facet inspection emblem</string>
+    <string name="cd_menu_hero">Fruit half resting on the inspection turntable</string>
+    <string name="cd_pause">Hold inspection</string>
+    <string name="cd_home">Return to menu</string>
+    <string name="cd_disc">Fruit half on a turntable</string>
+    <string name="cd_fuses">%1$d of %2$d fuses left</string>
+    <string name="cd_projection">%1$s projection: %2$s, target %3$s</string>
+    <string name="cd_selected">Selected disc</string>
+    <string name="cd_sealed">Sealed disc</string>
+    <string name="cd_score">Score %1$s</string>
+    <string name="cd_setting_on">On</string>
+    <string name="cd_setting_off">Off</string>
+</resources>
